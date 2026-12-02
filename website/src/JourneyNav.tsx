@@ -43,7 +43,7 @@ export function JourneyNav() {
   return <nav className={`journey-nav${open ? ' is-open' : ''}`} aria-label="Energy journey">
     <button className="journey-toggle" type="button" aria-expanded={open} aria-controls="journey-list" onClick={() => setOpen(!open)}><span className="journey-toggle-index">{chapters[active][1]} / 12</span><span>{chapters[active][2]}</span><span aria-hidden="true">{open ? '−' : '+'}</span></button>
     <div className="journey-panel" id="journey-list">
-      <div className="journey-heading"><span>ENERGY JOURNEY</span><span>{chapters[active][1]} / 12</span></div>
+      <div className="journey-heading"><span>Energy journey</span><span>{chapters[active][1]} / 12</span></div>
       <div className="journey-rail" aria-hidden="true"><span ref={progress}/></div>
       <ol>{chapters.map(([id, number, label], index) => <li key={id}><a href={`#${id}`} aria-current={active === index ? 'location' : undefined} onClick={() => setOpen(false)}><span className="journey-dot" aria-hidden="true"/><span className="journey-number">{number}</span><span className="journey-label">{label}</span></a></li>)}</ol>
     </div>

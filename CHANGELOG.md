@@ -1,5 +1,20 @@
 # Change log
 
+## Hallmark review
+
+- Improved the chapter index legibility, keyboard focus and narrow-screen containment while preserving the approved visual direction.
+- Removed animation replay controls for reduced-motion preferences and disabled their replay behavior in that mode.
+- Increased selected explanatory text and label sizes, bounded image grid tracks and removed a viewport-width calculation from the chapter navigation.
+- Centralized existing CSS colours and font stacks as tokens, refined selected labels and replaced the decorative brand glyph with an SVG.
+- Improved control states and technical-label legibility, adjusted the power-budget heading column, and verified responsive navigation and reduced motion.
+
+## Project identity and team
+
+- Shortened each student name in the website roster to its first two words.
+- Added the university, department, instructor, teaching assistant and ten student names from the technical report cover to a dedicated website section.
+- Added direct team navigation and share descriptions; student IDs are omitted from the public website.
+
+
 ## Mobile diagrams and information layout
 
 - Reworked the system and protection diagrams as vertical flows and removed horizontal diagram scrolling.

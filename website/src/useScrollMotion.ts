@@ -20,7 +20,8 @@ export function useScrollMotion() {
       if (!paths.length) return;
       active.get(target)?.kill();
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const unit = reduced ? 0.28 : 0.8;
+      if (reduced) return;
+      const unit = 0.8;
       paths.forEach(path => {
         gsap.killTweensOf(path);
         const length = path.getTotalLength();
