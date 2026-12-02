@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+sources/
+knowledge/
+drafts/
+assets/
+report/verification/
+report/build_report.py
+Project20part1.pdf
+Specs.docx.pdf
