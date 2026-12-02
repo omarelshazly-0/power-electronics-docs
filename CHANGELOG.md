@@ -10,7 +10,7 @@
 
 ## Project identity and team
 
-- Shortened each student name in the website roster to its first two words.
+- Shortened student names in the website roster while keeping compound names intact.
 - Added the university, department, instructor, teaching assistant and ten student names from the technical report cover to a dedicated website section.
 - Added direct team navigation and share descriptions; student IDs are omitted from the public website.
 
