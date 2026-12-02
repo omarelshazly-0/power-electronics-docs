@@ -1,0 +1,307 @@
+{
+  "schema_note": "Primary document values are preliminary design targets pending simulation and confirmation, not measurements.",
+  "specifications": [
+    {
+      "name": "AC continuous output",
+      "value": 200,
+      "unit": "W",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "USB combined output",
+      "value": 15,
+      "unit": "W",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "USB output voltage",
+      "value": 5,
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "USB total current",
+      "value": 3,
+      "unit": "A",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "battery nominal voltage",
+      "value": 12.8,
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "battery capacity",
+      "value": 20,
+      "unit": "Ah",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "battery nominal energy",
+      "value": 256,
+      "unit": "Wh",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "charger input voltage",
+      "value": [
+        15,
+        18
+      ],
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "charger CC current",
+      "value": 5,
+      "unit": "A",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "charger CV voltage",
+      "value": [
+        14.4,
+        14.6
+      ],
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "solar panel nominal power",
+      "value": 100,
+      "unit": "W",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "solar panel Vmp",
+      "value": 18,
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "solar panel Imp",
+      "value": 5.5,
+      "unit": "A",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "solar panel Voc",
+      "value": 22,
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "solar charge current maximum",
+      "value": 7,
+      "unit": "A",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "inverter output voltage nominal",
+      "value": 220,
+      "unit": "V AC",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "inverter frequency",
+      "value": 50,
+      "unit": "Hz",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "inverter carrier frequency",
+      "value": 10,
+      "unit": "kHz",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "battery fuse",
+      "value": 40,
+      "unit": "A",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "overload disconnect approximate",
+      "value": 30,
+      "unit": "A",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "low voltage disconnect",
+      "value": [
+        10.5,
+        11
+      ],
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "low voltage reconnect",
+      "value": 12,
+      "unit": "V",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "fan activation",
+      "value": 50,
+      "unit": "degC",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "thermal disconnect",
+      "value": 80,
+      "unit": "degC",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "As stated in preliminary project specification",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "fractional Voc operating range",
+      "value": [
+        76,
+        80
+      ],
+      "unit": "% of Voc",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 3,
+      "assumptions": "Approximate fraction, subject to panel and operating conditions",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "estimated inverter input at 80% efficiency",
+      "value": 250,
+      "unit": "W",
+      "status": "CALCULATED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "Source estimate based on assumed conversion efficiencies and simultaneous loads",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "estimated USB input",
+      "value": 17,
+      "unit": "W",
+      "status": "CALCULATED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "Source estimate based on assumed conversion efficiencies and simultaneous loads",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "estimated combined battery draw",
+      "value": 267,
+      "unit": "W",
+      "status": "CALCULATED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "Source estimate based on assumed conversion efficiencies and simultaneous loads",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "name": "inverter efficiency assumption",
+      "value": 80,
+      "unit": "%",
+      "status": "PROPOSED",
+      "source": "Specs.docx.pdf",
+      "page": 2,
+      "assumptions": "Used in the source power budget, not a measured result",
+      "verification": "UNVERIFIED"
+    }
+  ]
+}

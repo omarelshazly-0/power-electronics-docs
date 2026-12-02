@@ -14,4 +14,4 @@ For local development, run `npm ci` and then `npm run dev` from `website/`. To p
 - Final PDF: `report/Power_Station_Technical_Report.pdf`
 - The website serves the PDF from `website/public/technical-report.pdf` and links it in its “Engineering, in detail” section.
 
-The public repository contains the current website and final report. Original source documents, research materials, and drafts remain outside the repository.
+The public repository contains the current website, final report, and `knowledge/specifications.json`, which the site imports to render its engineering values. Original source documents, research materials, and drafts remain outside the repository.
