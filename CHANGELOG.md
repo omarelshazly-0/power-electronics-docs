@@ -1,5 +1,11 @@
 # Change log
 
+## Project identity and team
+
+- Added the university, department, instructor, teaching assistant and ten student names from the technical report cover to a dedicated website section.
+- Added direct team navigation and share descriptions; student IDs are omitted from the public website.
+
+
 ## GitHub Pages preparation
 
 - Added a GitHub Actions workflow to build and deploy the website from `main`.
