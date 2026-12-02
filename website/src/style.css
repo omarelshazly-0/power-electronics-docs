@@ -62,4 +62,21 @@
 @media(min-width:1101px){main{margin-right:190px}footer{padding-right:200px}}
 @media(max-height:550px) and (min-width:1101px){.journey-nav{top:70px;bottom:12px;transform:none;overflow:auto}.journey-nav a{min-height:23px}}
 
-.hero-actions{display:flex;flex-wrap:wrap;gap:1.8rem}.team-link{color:#b8cbd4}.team-section{border-top:1px solid rgba(255,255,255,.13);scroll-margin-top:5rem}.team-intro{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:end}.team-intro h2{margin-bottom:0}.team-institution{max-width:35rem}.team-institution span,.team-supervision span,.team-roster-heading{font-family:var(--mono, monospace);font-size:.72rem;letter-spacing:.12em;color:#7fa9bc}.team-institution p{margin:.8rem 0;color:#d3e0e5;line-height:1.6}.team-supervision{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:5rem 0;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18);padding:2rem 0}.team-supervision div{display:flex;flex-direction:column;gap:.75rem}.team-supervision strong{font-size:clamp(1.15rem,2vw,1.6rem);font-weight:500;color:#fff}.team-roster-heading{display:flex;justify-content:space-between;gap:1rem}.team-roster ol{list-style:none;counter-reset:members;display:grid;grid-template-columns:1fr 1fr;column-gap:4rem;margin:1.4rem 0 0;padding:0}.team-roster li{counter-increment:members;display:flex;gap:1.1rem;align-items:baseline;padding:1.15rem 0;border-top:1px solid rgba(255,255,255,.13);color:#edf4f6;line-height:1.45}.team-roster li:before{content:counter(members, decimal-leading-zero);font-family:var(--mono, monospace);font-size:.7rem;color:#0297de}.team-section em{color:#fc734d}@media(max-width:700px){.team-intro,.team-supervision,.team-roster ol{grid-template-columns:1fr}.team-intro{gap:2rem}.team-supervision{margin:3rem 0;gap:1.7rem}.team-roster li{padding:1rem 0}}
+/* Vertical diagrams stay readable without a separate horizontal scroller. */
+.system-diagram{max-width:600px;margin:auto}.system-diagram svg{aspect-ratio:480/870}
+.protection-visual{max-width:480px;overflow:visible}.protection-flow{width:100%;height:auto}
+.protection-labels{font:15px 'IBM Plex Mono',monospace;letter-spacing:.04em;fill:#c2d5db;text-anchor:middle}
+.solar-curve-wrap,.inverter-visual,.system-figure{overflow:visible}
+.evidence-bottom{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.evidence-bottom>div{padding:12px 28px 16px 0;border-top:2px solid #0297de}
+.evidence-bottom>div+div{padding-left:28px;border-color:#fc734d}
+.evidence-bottom span{color:#8ad6f4}.evidence-bottom>div+div span{color:#ffad94}
+@media(max-width:600px){
+  .system-diagram svg,.solar-curve,.protection-flow,.inverter-visual .spwm{min-width:0}
+  .system-figure,.solar-curve-wrap,.inverter-visual,.protection-visual{overflow:visible}
+  .mobile-hint{display:none}
+  .svg-label,.inverter-visual .svg-label{font-size:19px;letter-spacing:0}
+  .protection-labels{font-size:16px}
+  .evidence-bottom{grid-template-columns:1fr;gap:20px}
+  .evidence-bottom>div+div{padding-left:0}
+}

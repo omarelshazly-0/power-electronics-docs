@@ -1,38 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 870" role="img" aria-labelledby="title desc">
   <title id="title">Proposed power station system flow</title>
-  <desc id="desc">Conceptual block diagram of solar and wall inputs feeding source selection and charging, then a battery supplying USB and an inverter. Protection and monitoring surround the battery. Exact interconnections remain unverified.</desc>
+  <desc id="desc">Solar and wall inputs feed source selection and charging, then a battery supplies USB and an inverter. Protection and monitoring surround the battery. Exact interconnections remain unverified.</desc>
   <defs>
-    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#08141b"/><stop offset="1" stop-color="#02070A"/></linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <marker id="blueArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0297DE"/></marker>
-    <marker id="orangeArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#FC734D"/></marker>
-    <style>
-      text{font-family:Inter,Arial,sans-serif;fill:#e8f3f8}.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.12em;fill:#9bb5c1;font-size:13px}.label{font-size:19px;font-weight:600}.sub{font-size:14px;fill:#9bb5c1}.node{fill:#0a1820;stroke:#31505e;stroke-width:1.5}.energy{fill:none;stroke:#0297DE;stroke-width:3;marker-end:url(#blueArrow)}.solar{fill:none;stroke:#FC734D;stroke-width:3;marker-end:url(#orangeArrow)}
-    </style>
+    <marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#64c8ee"/></marker>
+    <style>text{font-family:Inter,Arial,sans-serif;fill:#e8f3f8}.label{font-size:19px;font-weight:600}.sub{font-size:14px;fill:#a6bec7}.mono{font:13px monospace;fill:#9bb5c1}.node{fill:#0a1820;stroke:#31505e;stroke-width:1.5}.energy,.solar{fill:none;stroke:#0297de;stroke-width:3;marker-end:url(#flow-arrow)}.solar{stroke:#fc734d}</style>
   </defs>
-  <rect width="1200" height="640" rx="20" fill="url(#bg)"/>
-  <text class="mono" x="56" y="54">PROPOSED SYSTEM FLOW · CONCEPTUAL</text>
-  <text class="sub" x="56" y="82">High-level project architecture; exact interconnections are not verified.</text>
-  <!-- inputs -->
-  <g class="flow-node flow-solar" transform="translate(58 190)">
-    <rect class="node" width="190" height="90" rx="12" stroke="#FC734D"/>
-    <circle cx="32" cy="32" r="12" fill="none" stroke="#FC734D" stroke-width="2"/><path d="M32 9v-6M32 61v-6M9 32H3m58 0h-6M16 16l-5-5m42 42-5-5m0-32 5-5M16 48l-5 5" stroke="#FC734D" stroke-width="2"/>
-    <text class="label" x="58" y="38">Solar input</text><text class="sub" x="20" y="70">MPPT charging path</text>
-  </g>
-  <g class="flow-node flow-wall" transform="translate(58 360)">
-    <rect class="node" width="190" height="90" rx="12"/>
-    <path d="M28 18v30m-13-15h26m-20-9 14 18m0-18L21 42" stroke="#dbe9ef" stroke-width="2" fill="none"/>
-    <text class="label" x="58" y="38">Wall adapter</text><text class="sub" x="20" y="70">DC charging input</text>
-  </g>
-  <path class="solar" d="M248 235H315V300H365"/><path class="energy" d="M248 405H315V340H365"/>
-  <g class="flow-node flow-charger" transform="translate(365 270)"><rect class="node" width="220" height="100" rx="14"/><text class="mono" x="20" y="31">INPUT STAGE</text><text class="label" x="20" y="59">Source selection</text><text class="sub" x="20" y="82">CC/CV charge control</text></g>
-  <path class="energy" d="M585 320H670"/><circle class="flow-pulse" cx="585" cy="320" r="6" fill="#77d8ff" opacity="0"/>
-  <g class="flow-node flow-battery" transform="translate(670 250)"><rect class="node" width="190" height="140" rx="18" stroke="#0297DE"/><path d="M150 25v26m-8-19h16m-12 12h8" stroke="#0297DE" stroke-width="3"/><text class="label" x="25" y="46">Battery</text><text class="sub" x="25" y="70">{{BATTERY_VOLTAGE}} nominal*</text><text class="mono" x="25" y="118">STORAGE</text></g>
-  <path class="energy" d="M860 320H920V215H970"/><path class="energy" d="M920 320V425H970"/>
-  <g class="flow-node flow-usb" transform="translate(970 170)"><rect class="node" width="174" height="90" rx="12"/><text class="mono" x="18" y="29">DC OUTPUT</text><text class="label" x="18" y="58">USB · {{USB_VOLTAGE}}</text><text class="sub" x="18" y="78">Buck conversion</text></g>
-  <g class="flow-node flow-inverter" transform="translate(970 380)"><rect class="node" width="174" height="90" rx="12"/><text class="mono" x="18" y="29">AC OUTPUT</text><text class="label" x="18" y="58">Inverter</text><text class="sub" x="18" y="78">SPWM concept</text></g>
-  <path d="M765 390v72h-52" stroke="#80a6b5" stroke-width="1.5" stroke-dasharray="5 6" fill="none"/><path d="M765 390v135h138" stroke="#80a6b5" stroke-width="1.5" stroke-dasharray="5 6" fill="none"/>
-  <g transform="translate(540 500)"><text class="mono" x="0" y="0">PROTECTION</text><text class="sub" x="0" y="24">Battery and load safeguards</text></g>
-  <g transform="translate(820 500)"><text class="mono" x="0" y="0">MONITORING</text><text class="sub" x="0" y="24">Voltage · current · battery indication</text></g>
-  <text class="mono" x="56" y="600">*PROJECT TARGET · NOT AN EXPERIMENTALLY VERIFIED RESULT</text>
+  <rect width="480" height="870" rx="16" fill="#071219"/>
+  <text class="mono" x="24" y="38">PROPOSED SYSTEM FLOW · CONCEPTUAL</text>
+  <g class="flow-node flow-solar" transform="translate(24 76)"><rect class="node" width="195" height="82" rx="10"/><text class="label" x="16" y="32">Solar input</text><text class="sub" x="16" y="58">MPPT charging path</text></g>
+  <g class="flow-node flow-wall" transform="translate(261 76)"><rect class="node" width="195" height="82" rx="10"/><text class="label" x="16" y="32">Wall adapter</text><text class="sub" x="16" y="58">DC charging input</text></g>
+  <path class="solar" d="M121 158V185H175V210"/><path class="energy" d="M359 158V185H305V210"/>
+  <g class="flow-node flow-charger" transform="translate(85 210)"><rect class="node" width="310" height="100" rx="12"/><text class="mono" x="20" y="28">INPUT STAGE</text><text class="label" x="20" y="55">Source selection</text><text class="sub" x="20" y="78">CC/CV charge control</text></g>
+  <path class="energy" d="M240 310V365"/><circle class="flow-pulse" cx="240" cy="310" r="6" fill="#77d8ff" opacity="0"/>
+  <g class="flow-node flow-battery" transform="translate(85 365)"><rect class="node" width="310" height="105" rx="12"/><text class="mono" x="20" y="28">STORAGE</text><text class="label" x="20" y="56">Battery</text><text class="sub" x="20" y="80">{{BATTERY_VOLTAGE}} nominal · proposed</text></g>
+  <path class="energy" d="M240 470V510H121V550"/><path class="energy" d="M240 470V510H359V550"/>
+  <g class="flow-node flow-usb" transform="translate(24 550)"><rect class="node" width="195" height="90" rx="10"/><text class="mono" x="16" y="25">DC OUTPUT</text><text class="label" x="16" y="51">USB · {{USB_VOLTAGE}}</text><text class="sub" x="16" y="74">Buck conversion</text></g>
+  <g class="flow-node flow-inverter" transform="translate(261 550)"><rect class="node" width="195" height="90" rx="10"/><text class="mono" x="16" y="25">AC OUTPUT</text><text class="label" x="16" y="51">Inverter</text><text class="sub" x="16" y="74">SPWM concept</text></g>
+  <path d="M85 417H48V710H70 M395 417H432V710H410" stroke="#80a6b5" stroke-width="1.5" stroke-dasharray="5 6" fill="none"/>
+  <text class="mono" x="70" y="710">PROTECTION</text><text class="sub" x="70" y="735">Battery and load safeguards</text>
+  <text class="mono" x="70" y="775">MONITORING</text><text class="sub" x="70" y="800">Voltage · current · battery indication</text>
+  <text class="mono" x="24" y="845">CONNECTIONS REMAIN UNVERIFIED</text>
 </svg>

@@ -59,8 +59,8 @@ export function useScrollMotion() {
         }
       }
       if (key === 'protection') {
-        gsap.set('.trip-arm', { attr: { x2: 482, y2: 105 } }); gsap.set('.protection-output', { opacity: 1 }); gsap.set('.trip-warning', { opacity: 0.25 });
-        timeline.to('.trip-arm', { attr: { x2: 476, y2: 79 }, duration: unit * 0.45 }, unit * 0.4)
+        gsap.set('.trip-arm', { attr: { x2: 255, y2: 245 } }); gsap.set('.protection-output', { opacity: 1 }); gsap.set('.trip-warning', { opacity: 0.25 });
+        timeline.to('.trip-arm', { attr: { x2: 245, y2: 222 }, duration: unit * 0.45 }, unit * 0.4)
           .to('.protection-output', { opacity: 0.22, duration: unit * 0.35 }, unit * 0.48)
           .to('.trip-warning', { opacity: 1, duration: unit * 0.2 }, unit * 0.42);
       }
@@ -149,7 +149,7 @@ export function useScrollMotion() {
             .to(`.buck-states > div:nth-child(${i % 2 + 1})`, { borderColor: '#29404a', duration: 0.08 }, i / 6 + 0.09);
         }
         const trip = gsap.timeline({ scrollTrigger: { trigger: '.protection-visual', start: 'top 75%', end: 'bottom 30%', scrub: 0.7 } });
-        trip.to('.trip-arm', { attr: { x2: 476, y2: 79 }, duration: 0.45, ease: 'power1.inOut' }, 0.4)
+        trip.to('.trip-arm', { attr: { x2: 245, y2: 222 }, duration: 0.45, ease: 'power1.inOut' }, 0.4)
           .to('.protection-output', { opacity: 0.22, duration: 0.35 }, 0.5)
           .to('.trip-warning', { opacity: 1, duration: 0.2 }, 0.42);
       }, root);

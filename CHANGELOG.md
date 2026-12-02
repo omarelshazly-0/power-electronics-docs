@@ -1,10 +1,10 @@
 # Change log
 
-## Project identity and team
+## Mobile diagrams and information layout
 
-- Added the university, department, instructor, teaching assistant and ten student names from the technical report cover to a dedicated website section.
-- Added direct team navigation and share descriptions; student IDs are omitted from the public website.
-
+- Reworked the system and protection diagrams as vertical flows and removed horizontal diagram scrolling.
+- Adapted chart labels and condensed the monitoring and validation summaries for smaller screens.
+- Kept proposed and unverified status visible; numerical values remain sourced from the specification data.
 
 ## GitHub Pages preparation
 
